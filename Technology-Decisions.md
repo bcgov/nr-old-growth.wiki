@@ -16,15 +16,15 @@ Our initial decision for frontend will be Vue.js as it becomes more and more pop
 A good documentation for [map framework comparison](https://bcgov.github.io/bcwebmaps-options/). We select leaflet because it's open source and not hard to work with  
   
 ### UI library:  
-under reviewing
+We use [Bootstrap](https://bootstrap-vue.org/docs) for creating UI components, it's really powerful and supports vue3
 
 ### Test framework:  
-under reviewing
+Vue3 recommends [Vitest](https://vitest.dev) for unit test and [cypress](https://docs.cypress.io/guides/overview/why-cypress#In-a-nutshell) for end to end tests. They are builtin frameworks from Vue build tool - Vite[https://vitejs.dev]. We haven't explore too much on them
 
 ## Backend  
   
 ### Framework:  
-We want to use a node.js backend so we only need one package manage tool. We select [NestJs](https://docs.nestjs.com), which is a framework for building efficient, scalable Node.js server-side applications. It uses progressive JavaScript, is built with and fully supports TypeScript and combines elements of OOP (Object Oriented Programming). Our sibling team uses it and we have the [Greenfield-template](https://github.com/bcgov/greenfield-template) using it. It also supports an [integration](https://docs.nestjs.com/openapi/introduction) with [OpenAPI](https://swagger.io/specification/)  
+We want to use a node.js backend so we only need one package manage tool. We select [NestJs](https://docs.nestjs.com), which is a framework for building efficient, scalable Node.js server-side applications. It uses progressive JavaScript, is built with and fully supports TypeScript and combines elements of OOP (Object Oriented Programming). Our sibling team uses it and we have the [Greenfield-template](https://github.com/bcgov/greenfield-template) using it. It also supports an [integration](https://docs.nestjs.com/openapi/introduction) with [OpenAPI](https://swagger.io/specification/). It also provides an integration package @nestjs/typeorm which makes the connection with database easier
   
 ### Api:   
 We select the [OpenAPI](https://swagger.io/specification/) as it works well with our backend framework nestjs and also allow us to try the execution and the requests through the web, which is really helpful and convenient  
