@@ -31,7 +31,7 @@ We want to use a node.js backend so we only need one package manage tool. We sel
 ### Api:   
 We selected the [OpenAPI](https://swagger.io/specification/) as it works well with our backend framework nestjs and also allow us to try the execution and the requests through the web, which is really helpful and convenient  
 
-### Promise-based HTTP Client
+### Promise-based HTTP Client:
 We chose [Axios](https://axios-http.com/docs/intro) as our promised-based HTTP client because it supports all browsers, automatically stringifies the data when sending requests and it is very easy to use.
   
 ### Database:  
