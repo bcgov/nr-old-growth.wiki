@@ -17,6 +17,12 @@ Our initial decision for frontend will be Vue.js V.3 as it becomes more and more
   
 Here, there is a good documentation for [map framework comparison](https://bcgov.github.io/bcwebmaps-options/). We select leaflet because it's open source and not hard to work with  
   
+### Form:  
+* [formsflow.ai](https://github.com/AOT-Technologies/forms-flow-ai) is a super powerful tool that supports form building, workflow, security and it's open source. It seems a little bit complicate to integrate with, but we could always request a demo and onboarding session with the AOT team    
+* [Common Hosted Form Service (CHEFS)](https://bcgov.github.io/common-service-showcase/services/chefs.html) supports form building, easy to use and supports the form submission and review  
+
+Since we are not very clear what the requirement will be, we haven't explore too much on them, only have a general idea at this stage 
+
 ### UI library:  
 We use [Bootstrap](https://bootstrap-vue.org/docs) for creating UI components, it's really powerful and supports vue3
 
@@ -32,8 +38,13 @@ We want to use a node.js backend so we only need one package manage tool. We sel
 We selected the [OpenAPI](https://swagger.io/specification/) as it works well with our backend framework nestjs and also allow us to try the execution and the requests through the web, which is really helpful and convenient  
 
 ### Promise-based HTTP Client:
-We chose [Axios](https://axios-http.com/docs/intro) as our promised-based HTTP client because it supports all browsers, automatically stringifies the data when sending requests and it is very easy to use.
+We chose [Axios](https://axios-http.com/docs/intro) as our promised-based HTTP client because it supports all browsers, automatically stringifies the data when sending requests and it is very easy to use  
   
-### Database:  
+## Database:  
 PostgreSQL and PostGIS
+
+## Backlogs:
+* Contribute on Greenfield template to provide a sample connection between backend and database, and update our repo to match this update 
+* Explore how to make a production deploy, we current don't have a prod namespace to play around  
+* Frontend can successfully get response from backend through api calls, we are currently having some [Cross-Origin Resource Sharing (Cors)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) problem, so our request only works locally  
 
