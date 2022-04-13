@@ -5,15 +5,17 @@
 ### Framework:  
 * [Angular](https://angular.io/docs) is an application design framework and development platform for creating efficient and sophisticated single-page apps, and the latest version is using typescript. Our sibling team uses Angular for their application [FOM](https://github.com/bcgov/nr-fom-public) with an [initial reason](https://apps.nrs.gov.bc.ca/int/confluence/display/AR/2021-01-20+FOM+-+Forest+Operations+Map) of reusing some of the previous code. It uses the 2-way data binding which is a big advantage we love   
 * [React](https://reactjs.org/docs/getting-started.html) is a JavaScript library for building user interface, which also supports the typescript. We met other teams using react and leaflet map. It's lightweight and uses [virtual dom](https://reactjs.org/docs/faq-internals.html) which makes refreshing data faster in web pages  
-* [Vue.js](https://vuejs.org/guide/introduction.html) is a JavaScript framework for building user interfaces. It builds on top of standard HTML, CSS and JavaScript, and provides a declarative and component-based programming model that helps efficiently develop user interfaces.  The latest version supports typescript, and it combines the advantages of both Angular and React. A good documentation about the comparison of frameworks is at [here](https://v2.vuejs.org/v2/guide/comparison.html?redirect=true)  
+* [Vue.js](https://vuejs.org/guide/introduction.html) is a JavaScript framework for building user interfaces. It builds on top of standard HTML, CSS and JavaScript, and provides a declarative and component-based programming model that helps efficiently develop user interfaces.  The latest version supports typescript, and it combines the advantages of both Angular and React. 
+
+[Here](https://v2.vuejs.org/v2/guide/comparison.html?redirect=true) there is a good documentation about the comparison of the aforementioned frameworks.  
   
-Our initial decision for frontend will be Vue.js as it becomes more and more popular and easy to get start. It also supports the features our team members like. All of the three framework are good options, we select based on our preference :D 
+Our initial decision for frontend will be Vue.js V.3 as it becomes more and more popular and easy to get start. It also supports the features our team members like. All of the three framework are good options, we select based on our preference :D 
   
 ### Map:  
 * [Arcgis javascript api](https://developers.arcgis.com/javascript/latest/) allows us to build maps with all the features supported by Arcgis online. Our TAP data is supported by arcgis, and it doesn't need extra packages for drawing and geo searching. But we might have license issues along the way  
 * [Leaflet](https://leafletjs.com) is the leading open-source JavaScript library for mobile-friendly interactive maps. We like that it's open source, and has many plugin options. The drawing and geo searching need extra packages, but could get recommendations from the [leaflet official plugin page](https://leafletjs.com/SlavaUkraini/plugins.html)  
   
-A good documentation for [map framework comparison](https://bcgov.github.io/bcwebmaps-options/). We select leaflet because it's open source and not hard to work with  
+Here, there is a good documentation for [map framework comparison](https://bcgov.github.io/bcwebmaps-options/). We select leaflet because it's open source and not hard to work with  
   
 ### UI library:  
 We use [Bootstrap](https://bootstrap-vue.org/docs) for creating UI components, it's really powerful and supports vue3
@@ -27,7 +29,10 @@ Vue3 recommends [Vitest](https://vitest.dev) for unit test and [cypress](https:/
 We want to use a node.js backend so we only need one package manage tool. We select [NestJs](https://docs.nestjs.com), which is a framework for building efficient, scalable Node.js server-side applications. It uses progressive JavaScript, is built with and fully supports TypeScript and combines elements of OOP (Object Oriented Programming). Our sibling team uses it and we have the [Greenfield-template](https://github.com/bcgov/greenfield-template) using it. It also supports an [integration](https://docs.nestjs.com/openapi/introduction) with [OpenAPI](https://swagger.io/specification/). It also provides an integration package @nestjs/typeorm which makes the connection with database easier
   
 ### Api:   
-We select the [OpenAPI](https://swagger.io/specification/) as it works well with our backend framework nestjs and also allow us to try the execution and the requests through the web, which is really helpful and convenient  
+We selected the [OpenAPI](https://swagger.io/specification/) as it works well with our backend framework nestjs and also allow us to try the execution and the requests through the web, which is really helpful and convenient  
+
+### Promise-based HTTP Client
+We chose [Axios](https://axios-http.com/docs/intro) as our promised-based HTTP client because it supports all browsers, automatically stringifies the data when sending requests and it is very easy to use.
   
 ### Database:  
 PostgreSQL and PostGIS
