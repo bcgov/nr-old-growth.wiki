@@ -19,7 +19,7 @@ A good documentation for [map framework comparison](https://bcgov.github.io/bcwe
 We use [Bootstrap](https://bootstrap-vue.org/docs) for creating UI components, it's really powerful and supports vue3
 
 ### Test framework:  
-Vue3 recommends [Vitest](https://vitest.dev) for unit test and [cypress](https://docs.cypress.io/guides/overview/why-cypress#In-a-nutshell) for end to end tests. They are builtin frameworks from Vue build tool - Vite[https://vitejs.dev]. We haven't explore too much on them
+Vue3 recommends [Vitest](https://vitest.dev) for unit test and [cypress](https://docs.cypress.io/guides/overview/why-cypress#In-a-nutshell) for end to end tests. They are builtin frameworks from Vue build tool - [Vite](https://vitejs.dev). We haven't explore too much on them
 
 ## Backend  
   
