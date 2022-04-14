@@ -19,7 +19,7 @@ Here, there is a good documentation for [map framework comparison](https://bcgov
   
 ### Form:  
 * [formsflow.ai](https://github.com/AOT-Technologies/forms-flow-ai) is a super powerful tool that supports form building, workflow, security and it's open source. It seems a little bit complicate to integrate with, but we could always request a demo and onboarding session with the AOT team    
-* [Common Hosted Form Service (CHEFS)](https://bcgov.github.io/common-service-showcase/services/chefs.html) supports form building, easy to use and supports the form submission and review  
+* [Common Hosted Form Service (CHEFS)](https://bcgov.github.io/common-service-showcase/services/chefs.html) supports form building, easy to use and supports the form submission and review, but seems like not support file upload  
 
 Since we are not very clear what the requirement will be, we haven't explore too much on them, only have a general idea at this stage 
 
