@@ -47,5 +47,6 @@ PostgreSQL and PostGIS
 ## Backlogs:
 * Contribute on Greenfield template to provide a sample connection between backend and database, and update our repo to match this update 
 * Explore how to make a production deploy, we current don't have a prod namespace to play around  
-* Frontend can successfully get response from backend through api calls, we are currently having some [Cross-Origin Resource Sharing (Cors)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) problem, so our request only works locally  
+* Frontend can successfully get response from backend through api calls, we are currently having some [Cross-Origin Resource Sharing (Cors)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) problem, so our request only works locally 
+* User login 
 
