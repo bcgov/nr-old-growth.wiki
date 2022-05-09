@@ -47,15 +47,15 @@ We selected the [OpenAPI](https://swagger.io/specification/) as it works well wi
 PostgreSQL and PostGIS
 
 ## Backlogs:
-[] User login  
-[] Add check of file size, upload loading time  
-[] Add restriction for clicking submit button, check if all required field are entered, in correct format  
-[] Add feedback page, show the user the form got sent out or having error what they should do  
-[] Add some testing for both frontend and backend  
-[] Check how to store files  
-[] Create required tables  
-[] Update the pipeline to create/store db data  
-[] Format the development convention, branch name, pull request name, how to connect to jira ticket, commit message, place for learning doc  
+[ ] User login  
+[ ] Add check of file size, upload loading time  
+[ ] Add restriction for clicking submit button, check if all required field are entered, in correct format  
+[ ] Add feedback page, show the user the form got sent out or having error what they should do  
+[ ] Add some testing for both frontend and backend  
+[ ] Check how to store files  
+[ ] Create required tables  
+[ ] Update the pipeline to create/store db data  
+[ ] Format the development convention, branch name, pull request name, how to connect to jira ticket, commit message, place for learning doc  
 [x] Contribute on Greenfield template to provide a sample connection between backend and database, and update our repo to match this update  
 [x] Explore how to make a production deploy, we current don't have a prod namespace to play around: moved the deployment to new namespace, need to run the network policy config yaml to setup the namespace  
 [x] Frontend can successfully get response from backend through api calls: added frontend urls to cors whitelist in backend to avoid the cors issue; use ConfigMap and volume mount to pass env variables to frontend as in this [pull request](https://github.com/bcgov/nr-old-growth/pull/31)  
