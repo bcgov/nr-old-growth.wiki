@@ -20,8 +20,10 @@ Here, there is a good documentation for [map framework comparison](https://bcgov
 ### Form:  
 * [formsflow.ai](https://github.com/AOT-Technologies/forms-flow-ai) is a super powerful tool that supports form building, workflow, security and it's open source. It seems a little bit complicate to integrate with, but we could always request a demo and onboarding session with the AOT team    
 * [Common Hosted Form Service (CHEFS)](https://bcgov.github.io/common-service-showcase/services/chefs.html) supports form building, easy to use and supports the form submission and review, but seems like not support file upload  
+* Plain form written in vue and bootstrap, use the [html2pdf](https://ekoopmans.github.io/html2pdf.js/) node package to convert the webform to the pdf format. It works as doing a screenshot, and save it as a pdf file, so it won't display any hidden html element. It can be [converted to the format of a data url string](https://github.com/eKoopmans/html2pdf.js/issues/14), and then saved as a variable or send through email, and this is our choice   
 
-Since we are not very clear what the requirement will be, we haven't explore too much on them, only have a general idea at this stage 
+### Email service:
+* [Common Hosted Email Service (CHES)](https://bcgov.github.io/common-service-showcase/services/ches.html) provides the api for us to send email with attachments, onboarding details are documented in this [closed issue](https://github.com/bcgov/nr-old-growth/issues/35)  
 
 ### UI library:  
 We use [Bootstrap](https://bootstrap-vue.org/docs) for creating UI components, it's really powerful and supports vue3 
