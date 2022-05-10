@@ -48,9 +48,9 @@ PostgreSQL and PostGIS
 
 
 ## Issue track convention:
-- Github Issue: create issues for Jira tickets in the format of "S[sprint_number]-[jira_number]: [issue name]", like "S3-FSADT1-171: enable data validation", and put jira ticket url in the comment  
+- Github Issue: create issues for Jira tickets in the format of "S[sprint_number]-[jira_number]: [issue name]", like "S3-FSADT1-171: data validation", and put jira ticket url in the comment  
 - Branch: create two new branches for us, "sprint3-ma" and "spring3-ca", but feel like the branch name doesn't matter too much  
-- Commit message: `git commit -m "[commit convention]: message, refs: #[github issue number]"`, like `git commit -m "feat/frontend: updated web form, refs: #35"`  
+- Commit message: `git commit -m "[commit convention, feat/fix/debug/doc/refactor]/[frontend,backend,database,pipeline]: message, refs: #[github issue number]"`, like `git commit -m "feat/frontend: updated web form, refs: #35"`  
 - Pull request: pull request (to dev) name in the format of "Merge [github_issue_number]: message", like "Merge S3-FSADT1-171: enable data validation"; pull request (to main) name as "Merge to main: merge sprint 3"   
 
 
