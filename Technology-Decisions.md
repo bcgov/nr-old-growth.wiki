@@ -48,8 +48,8 @@ PostgreSQL and PostGIS
 
 
 ## Issue track convention:
-- Github Issue: create issues for Jira tickets in the format of "S[sprint_number]-[jira_number]: [issue name]", like "S3-FSADT1-171: data validation", and put jira ticket url in the comment  
-- Branch: create two new branches for us, "sprint3-ma" and "spring3-ca", but feel like the branch name doesn't matter too much  
+- Github Issue: create issues for Jira tickets in the format of "[jira_number]: [issue name]", like "FSADT1-171: data validation", and put jira ticket url in the comment  
+- Branch: create a new branch with the Jira number, for example "FSADT1-171"
 - Commit message: `git commit -m "[commit convention, feat/fix/debug/doc/refactor/test]/[frontend,backend,database,pipeline]: message, refs: #[github issue number]"`, like `git commit -m "feat/frontend: updated web form, refs: #35"`  
 - Pull request:  
   - pull request (to dev) name in the format of "Merge [github_issue_number]: message", like "Merge #37: enable data validation"  
@@ -58,7 +58,7 @@ PostgreSQL and PostGIS
 
 
 ## Backlogs:
-[ ] User login  
+[ ] User login - Authentication (keycloak)
 [ ] Add check of file size, upload loading time  
 [ ] Add restriction for clicking submit button, check if all required field are entered, in correct format  
 [ ] Add feedback page, show the user the form got sent out or having error what they should do  
