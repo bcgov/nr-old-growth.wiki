@@ -58,7 +58,7 @@ PostgreSQL and PostGIS
 
 
 ## Backlogs:
-[ ] User login - Authentication (keycloak)
+[ ] User login - Authentication (keycloak)  
 [ ] Add check of file size, upload loading time  
 [ ] Add restriction for clicking submit button, check if all required field are entered, in correct format  
 [ ] Add feedback page, show the user the form got sent out or having error what they should do  
