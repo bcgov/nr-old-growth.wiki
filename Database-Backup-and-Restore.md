@@ -67,6 +67,11 @@ The daily backup is stored in the `backups/daily/` directory as a gzip file (for
 ### **Discussion**
 
 - Could store the backup build image into the tools namespace, but when trying the pull the image, get an authentication error, so right now just store the image in the dev or prod namespace
+- See an error when run backup in a cron job, but it doesn't affect any functionality, the backup still runs successfully
+![](https://chat.developer.gov.bc.ca/file-upload/z8wekc8qgDPB6A8eM/Screen%20Shot%202022-06-01%20at%202.30.51%20PM.png)
+
+### **Code example**
+![image](https://user-images.githubusercontent.com/23131735/172919087-cf0a8ec0-d533-4a16-83ae-43c1f1c887ca.png)
 
 ## **Database restore**
 
