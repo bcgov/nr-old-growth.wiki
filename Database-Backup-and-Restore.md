@@ -51,7 +51,7 @@ Use the [backup container](https://github.com/BCDevOps/backup-container) provide
    ```
 ### **Update** 
 
-If want to update any config parameters inside the `backup-deploy.yaml` file after creating the config deployment, those parameters most likely are used as environment variables. Go to the namespace, administrator view -> workloads -> replicationControllers -> find the one for db backup -> environment, and then change it from there, then restart the deployment config.
+If want to update any config parameters inside the `backup-deploy.yaml` file after creating the config deployment, those parameters most likely are used as environment variables. Go to the namespace, administrator view -> workloads -> replicationControllers -> find the one for db backup -> environment, and then change it from there, then restart the deployment config  
 Or click the db backup deployment config -> click the pod -> select environment, the environment screen will show a note says that environment variables set from parent replication controller and a link to that RC. Click on that RC link and change the env from there, then restart the deployment config  
 
 
