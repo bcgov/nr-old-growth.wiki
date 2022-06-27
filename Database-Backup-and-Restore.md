@@ -49,6 +49,11 @@ Use the [backup container](https://github.com/BCDevOps/backup-container) provide
    ```
    oc -n d736c3-dev process -f ./openshift/templates/backup/backup-deploy.yaml -p NAME=nrog-testbkup -p IMAGE_NAMESPACE=d736c3-dev -p SOURCE_IMAGE_NAME=nrog-testbkup -p TAG_NAME=v1 -p BACKUP_VOLUME_NAME=nrog-testbkup-pvc -p ENVIRONMENT_FRIENDLY_NAME='NROG Dev DB Backups' -p ENVIRONMENT_NAME=d736c3-dev -p BACKUP_VOLUME_SIZE=12Gi -p VERIFICATION_VOLUME_SIZE=4Gi -p DATABASE_DEPLOYMENT_NAME=nrog-47-database -p NAMESPACE_NAME=d736c3-dev | oc -n d736c3-dev create -f -
    ```
+### **Update** 
+
+If want to update any config parameters inside the `backup-deploy.yaml` file after creating the config deployment, those parameters most likely are used as environment variables. Go to the namespace, administrator view -> workloads -> replicationControllers -> find the one for db backup -> environment, and then change it from there, then restart the deployment config.
+Or click the db backup deployment config -> click the pod -> select environment, the environment screen will show a note says that environment variables set from parent replication controller and a link to that RC. Click on that RC link and change the env from there, then restart the deployment config  
+
 
 ### **Cleanup**
 
