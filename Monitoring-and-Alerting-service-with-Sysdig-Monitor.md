@@ -2,7 +2,7 @@
 
 Please use the following steps to setup the Sysdig monitoring and alerting service:
 
-1. Compose a sysdig-team object manifest. Here is a sample:
+1. Compose a sysdig-team object manifest (YAML file). Here is a sample:
 
    ```
    apiVersion: ops.gov.bc.ca/v1alpha1
