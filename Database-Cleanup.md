@@ -19,7 +19,7 @@ and code = 'FAILED'
 4. Confirm the result  
 
 
-**###Connect to the openshift database from local**  
+### **Connect to the openshift database from local**  
 1. Run the following command in the terminal  
 ```
 # login to the namespace. 
