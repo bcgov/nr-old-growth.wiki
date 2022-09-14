@@ -1,4 +1,4 @@
-**###DB Cleanup**  
+## **DB Cleanup**
 In the case need to remove duplicate fail records in the database for old growth CHEFS API version:  
 
 1. Run the following query in the database in test deployment:  
